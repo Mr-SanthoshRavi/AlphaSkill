@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 310" width="1040" height="310" role="img" aria-label="AlphaSkill bounded continuous repair loop diagram">
+  <rect x="1" y="1" width="1038" height="308" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Bounded Continuous Repair Loop</text>
+  <text x="1008" y="38" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#6366F1">NO UNLIMITED LOOPS · MAX 3 ROUNDS</text>
+
+  <g font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif">
+    <rect x="36" y="88" width="150" height="68" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="111" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">Requirements</text>
+    <text x="111" y="137" text-anchor="middle" font-size="10.5" fill="#94A3B8">REQ-001 … REQ-N</text>
+
+    <line x1="186" y1="122" x2="226" y2="122" stroke="#94A3B8" stroke-width="1.5"/>
+    <polygon points="230,122 221,117 221,127" fill="#94A3B8"/>
+
+    <rect x="232" y="88" width="146" height="68" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="305" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">Implement</text>
+    <text x="305" y="137" text-anchor="middle" font-size="10.5" fill="#94A3B8">Minimal scoped fix</text>
+
+    <line x1="378" y1="122" x2="418" y2="122" stroke="#94A3B8" stroke-width="1.5"/>
+    <polygon points="422,122 413,117 413,127" fill="#94A3B8"/>
+
+    <rect x="424" y="88" width="166" height="68" rx="10" fill="#111827" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="507" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14B8A6">Verify &amp; Compare</text>
+    <text x="507" y="137" text-anchor="middle" font-size="10.5" fill="#94A3B8">Tests + regressions</text>
+
+    <!-- Decision branch YES -->
+    <line x1="590" y1="106" x2="660" y2="82" stroke="#14B8A6" stroke-width="1.5"/>
+    <polygon points="665,80 655,78 658,87" fill="#14B8A6"/>
+    <text x="618" y="83" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#14B8A6">PASS</text>
+
+    <rect x="668" y="54" width="328" height="58" rx="10" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="832" y="79" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F8FAFC">Final Audit &amp; Report</text>
+    <text x="832" y="98" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#14B8A6">VERIFIED (or PARTIAL if checks NOT_VERIFIED)</text>
+
+    <!-- Decision branch FAIL -->
+    <line x1="590" y1="138" x2="660" y2="162" stroke="#6366F1" stroke-width="1.5"/>
+    <polygon points="665,164 658,156 655,165" fill="#6366F1"/>
+    <text x="618" y="165" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#6366F1">FAIL</text>
+
+    <rect x="668" y="136" width="154" height="68" rx="10" fill="#111827" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="745" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Round &lt; 3?</text>
+    <text x="745" y="185" text-anchor="middle" font-size="10.5" fill="#94A3B8">Root-cause repair</text>
+
+    <!-- Round == 3 -> BLOCKED -->
+    <line x1="822" y1="170" x2="862" y2="170" stroke="#94A3B8" stroke-width="1.5"/>
+    <polygon points="866,170 857,165 857,175" fill="#94A3B8"/>
+    <text x="842" y="161" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#94A3B8">NO</text>
+
+    <rect x="868" y="136" width="128" height="68" rx="10" fill="#1E293B" stroke="#F8FAFC" stroke-width="1.5"/>
+    <text x="932" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">BLOCKED</text>
+    <text x="932" y="185" text-anchor="middle" font-size="10" fill="#94A3B8">Escalate to user</text>
+
+    <!-- Loop back to Implement -->
+    <path d="M 745 204 L 745 250 L 305 250 L 305 162" fill="none" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <polygon points="305,156 300,165 310,165" fill="#6366F1"/>
+    <text x="525" y="242" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#94A3B8">YES → record cause + fix in verification.json → retest + run regressions</text>
+
+    <text x="36" y="286" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#94A3B8">Task tracker enforces cap via: node scripts/verification/task-tracker.mjs repair</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 290" width="1040" height="290" role="img" aria-label="AlphaSkill coding agent integration architecture diagram">
+  <rect x="1" y="1" width="1038" height="288" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Agent Integration Architecture</text>
+  <text x="1008" y="38" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#94A3B8">PROJECT-LOCAL DEFAULT · OPTIONAL GLOBAL</text>
+
+  <g font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif">
+    <!-- Canonical Source -->
+    <rect x="34" y="96" width="218" height="106" rx="10" fill="#111827" stroke="#6366F1" stroke-width="2"/>
+    <text x="143" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#F8FAFC">Canonical Source</text>
+    <text x="143" y="150" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#14B8A6">skills/alphaskill/</text>
+    <text x="143" y="168" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#94A3B8">+ scripts/ (0 deps)</text>
+    <text x="143" y="186" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#94A3B8">install.ps1 · install.sh</text>
+
+    <!-- Arrows to 3 paths -->
+    <path d="M 252 128 L 328 90" fill="none" stroke="#14B8A6" stroke-width="1.5"/>
+    <line x1="252" y1="149" x2="328" y2="149" stroke="#6366F1" stroke-width="1.5"/>
+    <path d="M 252 170 L 328 214" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+
+    <!-- Installed paths -->
+    <rect x="330" y="60" width="330" height="58" rx="10" fill="#111827" stroke="#14B8A6"/>
+    <text x="348" y="85" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#14B8A6">.agents/skills/alphaskill/</text>
+    <text x="348" y="104" font-size="10.5" fill="#94A3B8">Marker snippet optionally in AGENTS.md</text>
+
+    <rect x="330" y="128" width="330" height="58" rx="10" fill="#111827" stroke="#6366F1"/>
+    <text x="348" y="153" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F8FAFC">.claude/skills/alphaskill/</text>
+    <text x="348" y="172" font-size="10.5" fill="#94A3B8">Marker snippet optionally in CLAUDE.md</text>
+
+    <rect x="330" y="196" width="330" height="58" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="348" y="221" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F8FAFC">.alphaskill/skill/</text>
+    <text x="348" y="240" font-size="10.5" fill="#94A3B8">Generic hosts + BOOTSTRAP.snippet.md</text>
+
+    <!-- Arrows to Agents -->
+    <line x1="660" y1="78" x2="720" y2="74" stroke="#14B8A6" stroke-width="1.5"/>
+    <line x1="660" y1="98" x2="720" y2="122" stroke="#14B8A6" stroke-width="1.5"/>
+    <line x1="660" y1="158" x2="720" y2="176" stroke="#6366F1" stroke-width="1.5"/>
+    <line x1="660" y1="226" x2="720" y2="232" stroke="#94A3B8" stroke-width="1.5"/>
+
+    <!-- Agent boxes -->
+    <rect x="722" y="54" width="286" height="38" rx="8" fill="#1E293B" stroke="#14B8A6"/>
+    <text x="738" y="77" font-size="12" font-weight="600" fill="#F8FAFC">Google Antigravity</text>
+    <text x="992" y="77" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#94A3B8">CLI NOT TESTED</text>
+
+    <rect x="722" y="104" width="286" height="38" rx="8" fill="#1E293B" stroke="#14B8A6"/>
+    <text x="738" y="127" font-size="12" font-weight="600" fill="#F8FAFC">OpenAI Codex</text>
+    <text x="992" y="127" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#94A3B8">CLI NOT TESTED</text>
+
+    <rect x="722" y="156" width="286" height="38" rx="8" fill="#1E293B" stroke="#6366F1"/>
+    <text x="738" y="179" font-size="12" font-weight="600" fill="#F8FAFC">Claude Code</text>
+    <text x="992" y="179" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#94A3B8">CLI NOT TESTED</text>
+
+    <rect x="722" y="210" width="286" height="38" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="738" y="233" font-size="12" font-weight="600" fill="#F8FAFC">Generic Agent Hosts</text>
+    <text x="992" y="233" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#94A3B8">LAYOUT VERIFIED</text>
+
+    <text x="34" y="274" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#94A3B8">Runtime state stored per project in .alphaskill/{project,tasks,references,backups}/ · no secrets stored</text>
+  </g>
+</svg>

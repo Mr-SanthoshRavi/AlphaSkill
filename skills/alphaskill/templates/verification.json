@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "taskId": "task-001",
+  "title": "Replace with task title",
+  "mode": "MAINTAIN",
+  "status": "PENDING",
+  "updatedAt": "2026-12-26T00:00:00.000Z",
+  "maxRepairRounds": 3,
+  "filesModified": [],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "Replace with mandatory requirement",
+      "tier": "mandatory",
+      "status": "PENDING",
+      "verificationMethod": "unit_test",
+      "evidence": "",
+      "repairRounds": 0
+    }
+  ],
+  "checks": {
+    "build": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "unitTests": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "integrationTests": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "security": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "consistency": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "responsive": { "status": "NOT_VERIFIED", "command": "", "summary": "" },
+    "regression": { "status": "NOT_VERIFIED", "command": "", "summary": "" }
+  },
+  "repairHistory": [],
+  "remainingIssues": [],
+  "limitations": []
+}

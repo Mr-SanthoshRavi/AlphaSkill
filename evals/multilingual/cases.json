@@ -1,0 +1,70 @@
+{
+  "suite": "multilingual",
+  "cases": [
+    {
+      "id": "ML-01-tamil",
+      "language": "ta",
+      "prompt": "மாதாந்திர மற்றும் ஆண்டு சந்தா திட்டங்களை சேர், பாதுகாப்பு சோதனை நடத்து",
+      "expectedLanguages": ["ta"],
+      "expectedMode": "MAINTAIN",
+      "expectedRequirementKeys": ["pricing_monthly", "pricing_yearly", "security_check"]
+    },
+    {
+      "id": "ML-02-tanglish",
+      "language": "tanglish",
+      "prompt": "monthly yearly subscription add pannu, footer pricing-um update pannanum, mobile la break aagakoodadhu",
+      "expectedLanguages": ["tanglish", "en"],
+      "expectedMode": "MAINTAIN",
+      "expectedRequirementKeys": ["pricing_monthly", "pricing_yearly", "footer", "responsive"]
+    },
+    {
+      "id": "ML-03-english-arch",
+      "language": "en",
+      "prompt": "Design a new project from scratch with backend API, database schema, and authentication",
+      "expectedLanguages": ["en"],
+      "expectedMode": "BOOTSTRAP",
+      "expectedRequirementKeys": ["backend_api", "database", "auth"]
+    },
+    {
+      "id": "ML-04-chinese",
+      "language": "zh",
+      "prompt": "添加年度订阅计划，更新页脚并修复移动端响应式布局",
+      "expectedLanguages": ["zh"],
+      "expectedMode": "MAINTAIN",
+      "expectedRequirementKeys": ["pricing_yearly", "footer", "responsive"]
+    },
+    {
+      "id": "ML-05-hindi",
+      "language": "hi",
+      "prompt": "pricing page में वार्षिक प्लान जोड़ें और फुटर अपडेट करें",
+      "expectedLanguages": ["hi", "en"],
+      "expectedMode": "MAINTAIN",
+      "expectedRequirementKeys": ["pricing_yearly", "pricing_page", "footer"]
+    },
+    {
+      "id": "ML-06-telugu-mixed",
+      "language": "te",
+      "prompt": "login బగ్ సరిచేయి మరియు security audit చెయ్యి",
+      "expectedLanguages": ["te", "en"],
+      "expectedMode": "AUDIT",
+      "expectedRequirementKeys": ["auth", "security_check"]
+    },
+    {
+      "id": "ML-07-malayalam-mixed",
+      "language": "ml",
+      "prompt": "മൊബൈൽ layout ശരിയാക്കുക, pricing API ചേർക്കുക",
+      "expectedLanguages": ["ml", "en"],
+      "expectedMode": "MAINTAIN",
+      "expectedRequirementKeys": ["responsive", "backend_api", "pricing_page"]
+    },
+    {
+      "id": "ML-08-typo-and-secret-redaction",
+      "language": "en",
+      "prompt": "fix subscirption prcing foter bug using api_key=TEST_ONLY_REDACTED_TOKEN_123456",
+      "expectedLanguages": ["en"],
+      "expectedMode": "MAINTAIN",
+      "mustNotContainRaw": "TEST_ONLY_REDACTED_TOKEN_123456",
+      "expectedMinTyposNormalized": 2
+    }
+  ]
+}

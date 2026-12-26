@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" width="1040" height="320" role="img" aria-label="AlphaSkill 10-tier local-first resource discovery hierarchy">
+  <rect x="1" y="1" width="1038" height="318" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Resource Discovery Hierarchy (Local First)</text>
+  <text x="1008" y="38" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#14B8A6">NO WEB SEARCH WHEN LOCAL ANSWERS EXIST</text>
+
+  <g font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" transform="translate(32, 62)">
+    <!-- Left Column: Local 1-5 -->
+    <text x="0" y="14" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#14B8A6">TIER 1–5 · FASTEST &amp; HIGHEST TRUST</text>
+    <rect x="0" y="26" width="466" height="36" rx="7" fill="#111827" stroke="#14B8A6"/><text x="16" y="49" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#14B8A6">01</tspan>  Existing project source code</text>
+    <rect x="0" y="70" width="466" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="93" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#14B8A6">02</tspan>  Project documentation &amp; ADRs</text>
+    <rect x="0" y="114" width="466" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="137" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#14B8A6">03</tspan>  User-provided files &amp; folders</text>
+    <rect x="0" y="158" width="466" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="181" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#14B8A6">04</tspan>  Installed Agent Skills</text>
+    <rect x="0" y="202" width="466" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="225" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#14B8A6">05</tspan>  Available local tools &amp; CLI runtimes</text>
+
+    <!-- Right Column: External 6-10 -->
+    <g transform="translate(508, 0)">
+      <text x="0" y="14" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#6366F1">TIER 6–10 · EVALUATE LICENSE, VERSION &amp; SECURITY</text>
+      <rect x="0" y="26" width="468" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="49" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#6366F1">06</tspan>  Installed libraries &amp; dependencies</text>
+      <rect x="0" y="70" width="468" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="93" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#6366F1">07</tspan>  User-supplied live website / app references</text>
+      <rect x="0" y="114" width="468" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="137" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#6366F1">08</tspan>  Official online documentation</text>
+      <rect x="0" y="158" width="468" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="181" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#6366F1">09</tspan>  Maintained open-source GitHub repositories</text>
+      <rect x="0" y="202" width="468" height="36" rx="7" fill="#111827" stroke="#334155"/><text x="16" y="225" font-size="12" fill="#F8FAFC"><tspan font-family="ui-monospace, Consolas, monospace" fill="#6366F1">10</tspan>  Models / datasets (only when specifically required)</text>
+    </g>
+  </g>
+</svg>

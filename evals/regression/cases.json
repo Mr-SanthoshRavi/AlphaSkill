@@ -1,0 +1,16 @@
+{
+  "suite": "regression",
+  "cases": [
+    {
+      "id": "REG-01-bounded-repair-escalation",
+      "maxRepairRounds": 3,
+      "expectedFinalStatus": "BLOCKED",
+      "expectedEscalatedAtRound": 3
+    },
+    {
+      "id": "REG-02-repair-recovers-before-cap",
+      "maxRepairRounds": 3,
+      "expectedFinalStatus": "PARTIAL"
+    }
+  ]
+}

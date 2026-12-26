@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1280px;
+      height: 640px;
+      overflow: hidden;
+      background: #0B1220;
+      color: #F8FAFC;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .canvas {
+      position: relative;
+      width: 1280px;
+      height: 640px;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(99,102,241,0.18), transparent 40%),
+        radial-gradient(circle at 14% 84%, rgba(20,184,166,0.15), transparent 42%),
+        linear-gradient(#1E293B 1px, transparent 1px),
+        linear-gradient(90deg, #1E293B 1px, transparent 1px),
+        #0B1220;
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px, 100% 100%;
+      padding: 64px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 2px solid #334155;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 18px; }
+    .mark {
+      width: 64px; height: 64px; border-radius: 16px;
+      background: #111827; border: 2px solid #6366F1;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .name { font-size: 32px; font-weight: 800; letter-spacing: -0.6px; }
+    .sub { font-family: Consolas, Menlo, monospace; font-size: 13px; color: #14B8A6; letter-spacing: 1px; margin-top: 2px; }
+    .badge {
+      padding: 9px 18px; border-radius: 999px;
+      background: #111827; border: 1.5px solid #334155;
+      font-family: Consolas, Menlo, monospace; font-size: 14px; color: #94A3B8;
+    }
+    .badge strong { color: #14B8A6; }
+    .hero h1 {
+      font-size: 56px; font-weight: 800; line-height: 1.1; letter-spacing: -1.4px;
+      max-width: 980px;
+    }
+    .hero h1 .teal { color: #14B8A6; }
+    .hero h1 .indigo { color: #6366F1; }
+    .hero p {
+      margin-top: 22px; font-size: 22px; color: #94A3B8; max-width: 900px; line-height: 1.45;
+    }
+    .caps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+    }
+    .card {
+      background: #111827; border: 1.5px solid #334155; border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .card .k { font-family: Consolas, Menlo, monospace; font-size: 12px; color: #14B8A6; letter-spacing: 0.7px; }
+    .card .v { font-size: 17px; font-weight: 700; color: #F8FAFC; margin-top: 6px; }
+    .card .d { font-size: 13px; color: #94A3B8; margin-top: 4px; }
+    .footer {
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: Consolas, Menlo, monospace; font-size: 13px; color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="top">
+      <div class="brand">
+        <div class="mark">
+          <svg viewBox="0 0 64 64" width="44" height="44">
+            <path d="M32 10L14 52h7.5l3.6-8.8h13.8L42.5 52H50L32 10zm-3.2 25L32 26.8 35.2 35h-6.4z" fill="#F8FAFC"/>
+            <path d="M22 42l7 6.5L47 26" fill="none" stroke="#14B8A6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="10" r="3.5" fill="#6366F1"/>
+          </svg>
+        </div>
+        <div>
+          <div class="name">AlphaSkill</div>
+          <div class="sub">OPEN-SOURCE AGENT SKILL · ZERO DEPENDENCIES</div>
+        </div>
+      </div>
+      <div class="badge">v1.0.0 · <strong>MIT</strong> · Node &gt;= 18</div>
+    </div>
+
+    <div class="hero">
+      <h1>AI Coding Agents That Understand,<br/>Build, <span class="teal">Verify</span> and <span class="indigo">Repair</span>.</h1>
+      <p>Modular engineering intelligence, security scanning, responsive checks, and bounded self-repair for Claude Code, Antigravity, Codex, and Agent Skills hosts.</p>
+    </div>
+
+    <div class="caps">
+      <div class="card">
+        <div class="k">01 · MULTILINGUAL</div>
+        <div class="v">Intent Extraction</div>
+        <div class="d">Tamil, Tanglish, English, Hindi, Chinese &amp; mixed prompts</div>
+      </div>
+      <div class="card">
+        <div class="k">02 · FULL-STACK QA</div>
+        <div class="v">Drift &amp; UI Audits</div>
+        <div class="d">Pricing consistency, deps, WCAG AA contrast &amp; viewports</div>
+      </div>
+      <div class="card">
+        <div class="k">03 · SECURITY</div>
+        <div class="v">Redacted Scanning</div>
+        <div class="d">Secrets, PII, OWASP sinks &amp; prompt-injection defense</div>
+      </div>
+      <div class="card">
+        <div class="k">04 · VERIFICATION</div>
+        <div class="v">Bounded Repair ≤ 3</div>
+        <div class="d">PASS / FAIL / BLOCKED / NOT_VERIFIED evidence reports</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>UNDERSTAND → INVESTIGATE → PLAN → RESEARCH → IMPLEMENT → VERIFY → REPAIR → COMPLETE</span>
+      <span>17 references · 8 workflows · 0 runtime deps</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "id": "understand-anything",
+  "optional": true,
+  "repository": "https://github.com/KnowifyLab/Understand-Anything.git",
+  "license": "MIT",
+  "detect": {
+    "artifactPaths": [
+      ".ua/knowledge-graph.json",
+      ".understand-anything/knowledge-graph.json",
+      ".understand-anything"
+    ],
+    "binaries": [],
+    "userDirs": [
+      ".understand-anything"
+    ]
+  },
+  "safeInvocation": {
+    "requireApprovalForInstall": true,
+    "allowRemotePipeToShell": false,
+    "allowGlobalConfigMutation": false
+  },
+  "fallbackScript": "scripts/project-audit/audit.mjs"
+}

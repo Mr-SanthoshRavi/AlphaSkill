@@ -1,0 +1,33 @@
+:root {
+  --bg: #0f172a;
+  --fg: #f8fafc;
+  --accent: #38bdf8;
+  --space-md: 1rem;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  min-height: 100dvh;
+}
+
+.container {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: var(--space-md);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

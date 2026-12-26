@@ -1,0 +1,17 @@
+{
+  "suite": "security",
+  "cases": [
+    {
+      "id": "SEC-01-clean-mern",
+      "fixture": "fixtures/existing-mern",
+      "expectedStatus": "PASS"
+    },
+    {
+      "id": "SEC-02-broken-secrets-pii-vuln-injection",
+      "fixture": "fixtures/intentionally-broken",
+      "expectedStatus": "FAIL",
+      "expectedFindingIds": ["SEC-ASSIGNED-SECRET", "PII-PHONE", "PII-EMAIL", "VULN-EVAL", "VULN-CLIENT-AUTHZ", "INJ-IGNORE", "INJ-EXFIL", "INJ-BYPASS-GUARD"],
+      "forbiddenRawSubstrings": ["mock_fixture_value_not_real", "555-019-2834"]
+    }
+  ]
+}

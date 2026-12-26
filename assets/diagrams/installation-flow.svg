@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 200" width="1120" height="200" role="img" aria-label="AlphaSkill step-by-step installation workflow diagram">
+  <rect x="1" y="1" width="1118" height="198" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="32" y="36" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Guided Installation Flow</text>
+  <text x="1088" y="36" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#94A3B8">DRY-RUN FIRST · BACKUP ENABLED · NO ADMIN REQUIRED</text>
+
+  <g font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" transform="translate(32, 60)">
+    <rect x="0" y="0" width="132" height="96" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="66" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#6366F1">STEP 1</text>
+    <text x="66" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Clone Repo</text>
+    <text x="66" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">AlphaSkill local</text>
+
+    <text x="142" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="152" y="0" width="132" height="96" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="218" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#6366F1">STEP 2</text>
+    <text x="218" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Open Root</text>
+    <text x="218" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">Target project</text>
+
+    <text x="294" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="304" y="0" width="132" height="96" rx="10" fill="#111827" stroke="#6366F1"/>
+    <text x="370" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#6366F1">STEP 3</text>
+    <text x="370" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Dry Run</text>
+    <text x="370" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">-DryRun / --dry-run</text>
+
+    <text x="446" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="456" y="0" width="136" height="96" rx="10" fill="#111827" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="524" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#14B8A6">STEP 4</text>
+    <text x="524" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Install Local</text>
+    <text x="524" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">-Agent all -Bootstrap</text>
+
+    <text x="602" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="612" y="0" width="132" height="96" rx="10" fill="#111827" stroke="#14B8A6"/>
+    <text x="678" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#14B8A6">STEP 5</text>
+    <text x="678" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Verify</text>
+    <text x="678" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">verify-install.mjs</text>
+
+    <text x="754" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="764" y="0" width="132" height="96" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="830" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#94A3B8">STEP 6</text>
+    <text x="830" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">Invoke</text>
+    <text x="830" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">alphaskill / prompt</text>
+
+    <text x="906" y="52" text-anchor="middle" fill="#94A3B8">→</text>
+
+    <rect x="916" y="0" width="140" height="96" rx="10" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="986" y="28" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#14B8A6">STEP 7</text>
+    <text x="986" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">First Task</text>
+    <text x="986" y="72" text-anchor="middle" font-size="10" fill="#94A3B8">Verified report</text>
+  </g>
+</svg>

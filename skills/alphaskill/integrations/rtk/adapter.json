@@ -1,0 +1,17 @@
+{
+  "id": "rtk",
+  "optional": true,
+  "repository": "https://github.com/rtk-ai/rtk.git",
+  "license": "Default (rtk): Apache-2.0 + BUSL-1.1; OSS (rtk-oss, RTK_EDITION=oss): Apache-2.0; Proxy (rtk-proxy): BUSL-1.1 (Change Date 2030-09-09 -> Apache-2.0)",
+  "versionChecked": "1.4.0",
+  "detect": {
+    "binaries": ["rtk"]
+  },
+  "safeInvocation": {
+    "preferWorkspaceScope": true,
+    "requireApprovalForInstall": true,
+    "allowGlobalConfigMutation": false,
+    "preserveErrorsAndPaths": true
+  },
+  "fallbackScript": "scripts/token-benchmark/benchmark.mjs"
+}

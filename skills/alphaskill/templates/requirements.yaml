@@ -1,0 +1,37 @@
+# AlphaSkill Requirements Specification
+# Copy to .alphaskill/tasks/<task-id>/requirements.yaml
+
+task:
+  id: "task-001"
+  title: "Replace with concise task title"
+  type: "feature_update" # new_project | feature_add | feature_update | bug_fix | uiux_improvement | security_audit | codebase_understanding | reference_recreation
+  mode: "MAINTAIN"       # BOOTSTRAP | MAINTAIN | AUDIT
+  source_language: "en"
+  original_prompt_summary: "Concise redacted summary preserving original meaning"
+
+requirements:
+  - id: "REQ-001"
+    description: "Replace with concrete mandatory requirement"
+    tier: "mandatory"    # mandatory | implied_consistency | optional
+    status: "PENDING"    # PENDING | IN_PROGRESS | PASS | FAIL | BLOCKED | NOT_VERIFIED
+    verification_method: "unit_test"
+    evidence: ""
+  - id: "REQ-002"
+    description: "Replace with linked consistency requirement"
+    tier: "implied_consistency"
+    status: "PENDING"
+    verification_method: "consistency_audit"
+    evidence: ""
+
+constraints:
+  preserve_existing_architecture: true
+  preserve_existing_features: true
+  preserve_uncommitted_changes: true
+  max_repair_rounds: 3
+
+ambiguities: []
+
+acceptance_criteria:
+  - "All mandatory requirements pass automated or explicit manual checks"
+  - "Related shared surfaces remain consistent"
+  - "Security and regression checks pass or unverified gaps are disclosed"

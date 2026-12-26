@@ -1,0 +1,22 @@
+{
+  "suite": "fullstack",
+  "cases": [
+    {
+      "id": "FS-01-consistent-pricing",
+      "fixture": "fixtures/existing-mern",
+      "expectedConsistencyStatus": "PASS"
+    },
+    {
+      "id": "FS-02-pricing-drift-detected",
+      "fixture": "fixtures/intentionally-broken",
+      "expectedConsistencyStatus": "FAIL",
+      "expectedIssueIds": ["CONSIST-PRICE-MONTHLY", "CONSIST-PLAN-FOOTER"]
+    },
+    {
+      "id": "FS-03-dependency-and-missing-import",
+      "fixture": "fixtures/intentionally-broken",
+      "expectedDepStatus": "FAIL",
+      "expectedFindingIds": ["DEP-UNPINNED-WILDCARD", "DEP-MISSING-LOCAL-IMPORT"]
+    }
+  ]
+}

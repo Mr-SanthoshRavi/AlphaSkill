@@ -1,0 +1,17 @@
+{
+  "suite": "uiux",
+  "cases": [
+    {
+      "id": "UI-01-clean-responsive-fixture",
+      "fixture": "fixtures/existing-mern",
+      "expectedStatus": "PASS",
+      "expectedRuntimeStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "UI-02-broken-responsive-and-contrast",
+      "fixture": "fixtures/intentionally-broken",
+      "expectedStatus": "FAIL",
+      "expectedFindingIds": ["RESP-NO-VIEWPORT", "A11Y-IMG-ALT", "RESP-FIXED-WIDTH", "UI-INVISIBLE-TEXT", "A11Y-LOW-CONTRAST"]
+    }
+  ]
+}

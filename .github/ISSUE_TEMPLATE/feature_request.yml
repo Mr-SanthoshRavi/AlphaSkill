@@ -1,0 +1,36 @@
+name: Feature Request
+description: Propose a focused improvement to AlphaSkill workflows, CLI helpers, or docs.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What real engineering workflow issue does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the minimal design (prefer zero-dependency core changes).
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Core skill / SKILL.md / references / workflows
+        - CLI scripts
+        - Installers
+        - Optional integration adapter
+        - Documentation / branding
+        - Tests / evals
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)

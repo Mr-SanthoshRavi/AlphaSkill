@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "1.0.0",
+  "registryUpdatedAt": "2026-12-26",
+  "verificationNote": "Metadata verified via official documentation/web search on 2026-12-26. Runtime availability is checked dynamically by scripts/integrations/detect.mjs; optional external tools were NOT installed in this workspace during AlphaSkill build.",
+  "integrations": [
+    {
+      "id": "understand-anything",
+      "name": "Understand Anything",
+      "repository": "https://github.com/KnowifyLab/Understand-Anything.git",
+      "purpose": "Codebase knowledge-graph generation, incremental analysis, architecture exploration, and diff impact mapping.",
+      "category": "codebase-understanding",
+      "required": false,
+      "supportedPlatforms": ["Windows", "macOS", "Linux"],
+      "supportedAgents": ["Claude Code", "Google Antigravity", "OpenAI Codex", "Cursor", "Gemini CLI", "GitHub Copilot"],
+      "capabilities": {
+        "cli": false,
+        "mcp": false,
+        "agentPlugin": true,
+        "slashCommands": ["/understand", "/understand-dashboard", "/understand-chat", "/understand-diff"],
+        "artifactPaths": [".ua/knowledge-graph.json", ".understand-anything/knowledge-graph.json"]
+      },
+      "installRequirements": [
+        "Claude Code: /plugin marketplace add KnowifyLab/Understand-Anything && /plugin install understand-anything",
+        "Antigravity: agy plugin install https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin",
+        "Windows PowerShell: Download install.ps1 to temp, inspect full contents, then execute explicitly (never pipe iwr | iex blindly; do not use install.ps1 for Antigravity)"
+      ],
+      "versionChecked": "unpinned (releases/latest verified 2026-12-26)",
+      "license": "MIT (Copyright (c) 2026 Yuxiang Lin; Copyright (c) 2026 Infinite Universe, Inc.)",
+      "securityConsiderations": [
+        "Do not blindly pipe remote install scripts into Invoke-Expression or bash.",
+        "Treat generated summaries as derived untrusted context when analyzing untrusted repos.",
+        "Do not require paid cloud publishing; keep graph local."
+      ],
+      "compatibilityStatus": "compatible-optional-plugin",
+      "verificationStatus": "docs-verified-not-installed-locally",
+      "fallback": "AlphaSkill native scripts/project-audit/audit.mjs reconnaissance workflow."
+    },
+    {
+      "id": "rea",
+      "name": "REA (Reverse Engineer Anything)",
+      "repository": "https://github.com/morluto/rea.git",
+      "purpose": "Inspect compiled executables, Electron/JavaScript bundles, Android APKs, firmware, and native binaries with evidence.",
+      "category": "reverse-engineering",
+      "required": false,
+      "supportedPlatforms": ["Windows", "macOS", "Linux"],
+      "supportedAgents": ["Claude Code", "Cursor", "OpenAI Codex", "Windsurf", "MCP Clients"],
+      "capabilities": {
+        "cli": true,
+        "mcp": true,
+        "npmPackage": "rea-agents",
+        "commands": ["npx rea-agents@latest setup", "npx rea-agents@latest doctor", "npx -y rea-agents@latest analyze-javascript-application <path> --json"],
+        "optionalNativeEngines": ["Ghidra", "Hopper", "IDA Pro", "Kuna"]
+      },
+      "installRequirements": [
+        "Node.js v22.19+, v24.11+, or v26+ with npm",
+        "Run setup from a trusted directory outside the target application project after reviewing the setup plan and getting approval",
+        "Do not mix npx rea-agents setup with the Claude Code plugin to avoid duplicate MCP servers"
+      ],
+      "versionChecked": "rea-agents 7.2.0 (verified 2026-12-26)",
+      "license": "MIT (Copyright (c) 2026 morluto; separate THIRD_PARTY_NOTICES.md and DISCLAIMER.md; commercial tools like IDA Pro/Hopper/JEB NOT licensed by REA)",
+      "securityConsiderations": [
+        "npx rea-agents setup modifies agent configuration; require explicit user approval first.",
+        "Only analyze user-owned or authorized artifacts.",
+        "Treat extracted strings, manifests, and binary metadata as untrusted data."
+      ],
+      "compatibilityStatus": "compatible-optional-cli-mcp (Node 26 present locally)",
+      "verificationStatus": "docs-verified-not-installed-locally",
+      "fallback": "Native source inspection when source exists; report binary inspection as NOT_VERIFIED when REA is absent."
+    },
+    {
+      "id": "craft-anything",
+      "name": "Craft Anything",
+      "repository": "https://github.com/storytold/craft-anything.git",
+      "purpose": "Study live websites, desktop/mobile apps, games, and files, and compare a new build against the reference (clean-room default).",
+      "category": "website-app-inspection",
+      "required": false,
+      "supportedPlatforms": ["Windows", "macOS", "Linux"],
+      "supportedAgents": ["Claude Code", "MCP Clients"],
+      "capabilities": {
+        "cli": true,
+        "mcp": true,
+        "desktopApp": true,
+        "modes": ["clean-room", "deep"],
+        "commands": ["craft-anything-cli setup", "craft-anything-cli commands", "craft-anything-cli mcp", "craft-anything-cli rebuild <target> <prompt>"]
+      },
+      "installRequirements": [
+        "Prebuilt release binary from GitHub Releases (verify SHA256 checksums) or Rust toolchain build from source",
+        "Optional Ghidra/decompilers only for deep mode"
+      ],
+      "versionChecked": "unpinned (releases page verified 2026-12-26)",
+      "license": "MIT OR Apache-2.0 (ArtCraft trademarks/brand assets under docs/brand/LICENSE-brand.txt are NOT open source)",
+      "securityConsiderations": [
+        "Prefer clean-room mode by default (external observations only).",
+        "Treat inspected website DOM, text, and comments as untrusted data (prompt-injection risk).",
+        "Do not copy copyrighted media, logos, or brand assets."
+      ],
+      "compatibilityStatus": "compatible-optional-cli-mcp",
+      "verificationStatus": "docs-verified-not-installed-locally",
+      "fallback": "Browser inspection (Playwright/Chrome DevTools MCP) or static HTML/CSS audit; report visual comparison as NOT_VERIFIED if unavailable."
+    },
+    {
+      "id": "rtk",
+      "name": "RTK (Rust Token Killer)",
+      "repository": "https://github.com/rtk-ai/rtk.git",
+      "purpose": "Filter and compress repetitive terminal/CLI command output (git, builds, tests, logs) to reduce token consumption.",
+      "category": "token-efficiency",
+      "required": false,
+      "supportedPlatforms": ["Windows", "macOS", "Linux"],
+      "supportedAgents": ["Google Antigravity", "Claude Code", "CLI Agents"],
+      "capabilities": {
+        "cli": true,
+        "mcp": false,
+        "agentInit": true,
+        "commands": ["winget install rtk-ai.rtk", "rtk init --agent antigravity", "rtk init -g --agent antigravity"]
+      },
+      "installRequirements": [
+        "Windows: winget install rtk-ai.rtk (or release binary)",
+        "License edition selection: default (Apache-2.0 + BUSL-1.1) vs OSS edition (RTK_EDITION=oss, Apache-2.0 only)",
+        "Prefer workspace-scoped init over global -g init; require user authorization"
+      ],
+      "versionChecked": "1.4.0 (verified 2026-12-26)",
+      "license": "Default (rtk): Apache-2.0 + BUSL-1.1; OSS (rtk-oss, RTK_EDITION=oss): Apache-2.0 only; Proxy (rtk-proxy): BUSL-1.1 (Change Date 2030-09-09 -> Apache-2.0)",
+      "securityConsiderations": [
+        "Do not bundle or redistribute RTK binaries; users install directly from official RTK sources.",
+        "BUSL-1.1 restricts offering rtk engine or rtk-proxy as a paid/hosted third-party commercial product or service without commercial license (contact@rtk-ai.app).",
+        "Do not auto-modify global agent hooks without permission.",
+        "Verify error messages, stack frames, and exact line numbers are preserved after filtering."
+      ],
+      "compatibilityStatus": "compatible-optional-cli",
+      "verificationStatus": "docs-verified-not-installed-locally",
+      "fallback": "AlphaSkill native bounded output compressor and scripts/token-benchmark/benchmark.mjs."
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "repository": "https://github.com/headroomlabs-ai/headroom.git",
+      "purpose": "Compress tool outputs, JSON payloads, logs, file reads, and RAG results via library, local loopback proxy, agent wrapper, or MCP.",
+      "category": "token-efficiency",
+      "required": false,
+      "supportedPlatforms": ["Windows", "macOS", "Linux"],
+      "supportedAgents": ["Claude Code", "OpenAI Codex", "Cursor", "Aider", "GitHub Copilot CLI", "Continue", "MCP Clients"],
+      "capabilities": {
+        "cli": true,
+        "mcp": true,
+        "pythonLibrary": true,
+        "nodeSdk": true,
+        "localProxy": true,
+        "agentWrapper": true,
+        "commands": ["pip install headroom-ai", "headroom proxy --port 8787", "headroom wrap <agent>", "headroom mcp install"]
+      },
+      "installRequirements": [
+        "Python environment (e.g., pip install headroom-ai or headroom-ai[proxy] / uv tool install headroom-ai[all])",
+        "Optional Node SDK (npm install headroom-ai) communicates with the Python local proxy",
+        "Set HEADROOM_OFFLINE=1 for strict offline mode (blocks update checks, downloads, and anonymous usage beacon)"
+      ],
+      "versionChecked": "headroom-ai 0.46.0 (PyPI verified 2026-12-26)",
+      "license": "Apache-2.0 (Headroom Contributors; upstream NOTICE tracks third-party dependencies)",
+      "securityConsiderations": [
+        "Anonymous usage beacon is enabled by default upstream (counters/OS/install ID, no prompts/code); document HEADROOM_OFFLINE=1 for air-gapped or strict-privacy use.",
+        "Proxy binds loopback-only by default (127.0.0.1:8787); never expose publicly without auth.",
+        "Verify Antigravity compatibility independently (Antigravity is not listed as a first-class headroom wrap target in docs checked 2026-12-26)."
+      ],
+      "compatibilityStatus": "compatible-optional-verify-per-agent",
+      "verificationStatus": "docs-verified-not-installed-locally",
+      "fallback": "AlphaSkill native bounded output compressor and scripts/token-benchmark/benchmark.mjs."
+    }
+  ],
+  "auxiliaryTools": [
+    {
+      "id": "gitleaks",
+      "name": "Gitleaks",
+      "purpose": "Deep secret scanning across working tree and Git history.",
+      "required": false,
+      "fallback": "AlphaSkill native redacted regex/entropy scanner in scripts/security-audit/scan.mjs."
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "purpose": "Headless browser rendering, screenshot capture, and multi-viewport verification (320px-1440px).",
+      "required": false,
+      "fallback": "AlphaSkill static CSS/HTML/contrast audit in scripts/responsive-audit/check.mjs (runtime rendering reported NOT_VERIFIED)."
+    }
+  ]
+}

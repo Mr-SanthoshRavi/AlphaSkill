@@ -1,0 +1,11 @@
+{
+  "suite": "token-efficiency",
+  "cases": [
+    {
+      "id": "TOK-01-compress-with-zero-error-loss",
+      "minByteSavingsPct": 40,
+      "requiredErrorRetentionPct": 100,
+      "requiredFileRefRetentionPct": 100
+    }
+  ]
+}

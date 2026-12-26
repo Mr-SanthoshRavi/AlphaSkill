@@ -1,0 +1,8 @@
+{
+  "name": "sample-intentionally-broken",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "some-pkg": "latest"
+  }
+}

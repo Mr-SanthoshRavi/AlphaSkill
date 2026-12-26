@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AlphaSkill icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+  <path d="M32 13L16 50h7.2l3.4-8.2h10.8L40.8 50H48L32 13zm-2.8 22.6L32 28.4l2.8 7.2h-5.6z" fill="#F8FAFC"/>
+  <path d="M23 41.5L29.2 47 45 27" fill="none" stroke="#14B8A6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="13" r="3" fill="#6366F1"/>
+</svg>

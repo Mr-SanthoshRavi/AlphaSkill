@@ -1,0 +1,18 @@
+{
+  "id": "rea",
+  "optional": true,
+  "repository": "https://github.com/morluto/rea.git",
+  "license": "MIT",
+  "versionChecked": "7.2.0",
+  "detect": {
+    "binaries": ["rea", "rea-agents"],
+    "npmPackage": "rea-agents",
+    "minNodeMajor": 22
+  },
+  "safeInvocation": {
+    "requireApprovalForInstall": true,
+    "mustRunOutsideTargetProject": true,
+    "allowGlobalConfigMutation": false
+  },
+  "fallback": "native-source-inspection-or-not-verified"
+}

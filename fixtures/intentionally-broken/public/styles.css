@@ -1,0 +1,10 @@
+.pricing-box {
+  width: 1200px;
+  height: 100vh;
+  background-color: #aaaaaa;
+  color: #999999;
+}
+
+.ghost-note {
+  color: transparent;
+}

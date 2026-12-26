@@ -1,0 +1,19 @@
+{
+  "suite": "project-understanding",
+  "cases": [
+    {
+      "id": "PU-01-bootstrap-mode",
+      "fixture": "fixtures/new-project",
+      "expectedMode": "BOOTSTRAP",
+      "expectedGraphFound": false
+    },
+    {
+      "id": "PU-02-existing-mern-with-ua-graph",
+      "fixture": "fixtures/existing-mern",
+      "expectedMode": "MAINTAIN",
+      "expectedGraphFound": true,
+      "expectedGraphFormat": "current",
+      "expectedFrameworks": ["React", "Express", "MongoDB"]
+    }
+  ]
+}

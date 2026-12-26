@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability
+    about: Do not disclose vulnerabilities publicly. Use GitHub Private Vulnerability Reporting or see SECURITY.md.
+  - name: Troubleshooting & Docs
+    url: https://github.com/Mr-SanthoshRavi/AlphaSkill/blob/main/docs/index.md
+    about: Browse setup guides, FAQ, and troubleshooting documentation.

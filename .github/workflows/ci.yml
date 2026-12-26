@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node-version: ['18', '22']
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Validate skill manifest, links, and JSON
+        run: node scripts/verification/validate-skill.mjs
+
+      - name: Run unit and regression tests
+        run: node --test evals/tests/*.test.mjs
+
+      - name: Run evaluation suite
+        run: node evals/run-evals.mjs
+
+      - name: Self-security scan (core directories)
+        run: |
+          node scripts/security-audit/scan.mjs --target skills --strict
+          node scripts/security-audit/scan.mjs --target scripts --strict
+          node scripts/security-audit/scan.mjs --target adapters --strict
+          node scripts/security-audit/scan.mjs --target installers --strict
+          node scripts/security-audit/scan.mjs --target docs --strict
+
+      - name: Smoke-test POSIX shell installers (Linux/macOS)
+        if: runner.os != 'Windows'
+        run: |
+          sh -n installers/install.sh installers/update.sh installers/uninstall.sh
+          tmp_dir="$(mktemp -d)"
+          sh installers/install.sh --target "$tmp_dir" --agent all --bootstrap --dry-run
+          sh installers/install.sh --target "$tmp_dir" --agent all --bootstrap
+          sh installers/update.sh --target "$tmp_dir" --agent all --bootstrap
+          sh installers/uninstall.sh --target "$tmp_dir" --agent all
+          rm -rf "$tmp_dir"
+
+      - name: Smoke-test PowerShell installer (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $tmp = Join-Path $env:RUNNER_TEMP "as-ci-ps7"
+          New-Item -ItemType Directory -Path $tmp -Force | Out-Null
+          ./installers/install.ps1 -TargetProject $tmp -Agent all -Bootstrap -DryRun
+          ./installers/install.ps1 -TargetProject $tmp -Agent all -Bootstrap
+          ./installers/update.ps1 -TargetProject $tmp -Agent all -Bootstrap
+          ./installers/uninstall.ps1 -TargetProject $tmp -Agent all
+          Remove-Item -LiteralPath $tmp -Recurse -Force

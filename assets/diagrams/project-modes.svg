@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 250" width="1040" height="250" role="img" aria-label="AlphaSkill BOOTSTRAP vs MAINTAIN vs AUDIT operating modes">
+  <rect x="1" y="1" width="1038" height="248" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="32" y="38" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Operating Modes: New vs Existing vs Audit</text>
+
+  <g font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif" transform="translate(32, 62)">
+    <rect x="0" y="0" width="310" height="156" rx="12" fill="#111827" stroke="#6366F1" stroke-width="1.5"/>
+    <rect x="18" y="18" width="96" height="22" rx="6" fill="#1E293B"/><text x="66" y="33" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#6366F1">BOOTSTRAP</text>
+    <text x="18" y="64" font-size="13.5" font-weight="700" fill="#F8FAFC">New Project</text>
+    <text x="18" y="88" font-size="11.5" fill="#94A3B8">• Pick minimal compatible stack</text>
+    <text x="18" y="108" font-size="11.5" fill="#94A3B8">• Define source of truth &amp; tokens</text>
+    <text x="18" y="128" font-size="11.5" fill="#94A3B8">• Build full vertical slice + tests</text>
+
+    <rect x="333" y="0" width="310" height="156" rx="12" fill="#111827" stroke="#14B8A6" stroke-width="1.5"/>
+    <rect x="351" y="18" width="92" height="22" rx="6" fill="#1E293B"/><text x="397" y="33" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#14B8A6">MAINTAIN</text>
+    <text x="351" y="64" font-size="13.5" font-weight="700" fill="#F8FAFC">Existing Project</text>
+    <text x="351" y="88" font-size="11.5" fill="#94A3B8">• Check Git status &amp; preserve diffs</text>
+    <text x="351" y="108" font-size="11.5" fill="#94A3B8">• Reuse .ua graph &amp; existing UI</text>
+    <text x="351" y="128" font-size="11.5" fill="#94A3B8">• Minimal edits + regression check</text>
+
+    <rect x="666" y="0" width="310" height="156" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <rect x="684" y="18" width="70" height="22" rx="6" fill="#1E293B"/><text x="719" y="33" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">AUDIT</text>
+    <text x="684" y="64" font-size="13.5" font-weight="700" fill="#F8FAFC">Read-Only Review</text>
+    <text x="684" y="88" font-size="11.5" fill="#94A3B8">• Zero source-file modifications</text>
+    <text x="684" y="108" font-size="11.5" fill="#94A3B8">• Secrets, drift, UI &amp; dep scans</text>
+    <text x="684" y="128" font-size="11.5" fill="#94A3B8">• Report findings &amp; unknowns</text>
+  </g>
+</svg>

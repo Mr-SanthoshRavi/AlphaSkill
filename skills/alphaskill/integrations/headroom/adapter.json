@@ -1,0 +1,20 @@
+{
+  "id": "headroom",
+  "optional": true,
+  "repository": "https://github.com/headroomlabs-ai/headroom.git",
+  "license": "Apache-2.0",
+  "versionChecked": "0.46.0",
+  "detect": {
+    "binaries": ["headroom"],
+    "pythonPackages": ["headroom", "headroom-ai"]
+  },
+  "safeInvocation": {
+    "recommendedEnv": {
+      "HEADROOM_OFFLINE": "1"
+    },
+    "requireApprovalForInstall": true,
+    "allowGlobalConfigMutation": false,
+    "preserveErrorsAndPaths": true
+  },
+  "fallbackScript": "scripts/token-benchmark/benchmark.mjs"
+}

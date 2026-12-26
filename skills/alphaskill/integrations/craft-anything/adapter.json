@@ -1,0 +1,15 @@
+{
+  "id": "craft-anything",
+  "optional": true,
+  "repository": "https://github.com/storytold/craft-anything.git",
+  "license": "MIT OR Apache-2.0 (brand assets excluded)",
+  "detect": {
+    "binaries": ["craft-anything-cli", "craft-anything"]
+  },
+  "safeInvocation": {
+    "defaultMode": "clean-room",
+    "requireApprovalForInstall": true,
+    "allowGlobalConfigMutation": false
+  },
+  "fallbackScript": "scripts/responsive-audit/check.mjs"
+}

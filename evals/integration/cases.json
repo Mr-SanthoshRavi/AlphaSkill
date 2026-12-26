@@ -1,0 +1,19 @@
+{
+  "suite": "integration",
+  "cases": [
+    {
+      "id": "INT-01-registry-complete",
+      "requiredIds": ["understand-anything", "rea", "craft-anything", "rtk", "headroom"]
+    },
+    {
+      "id": "INT-02-ua-graph-detected-on-fixture",
+      "fixture": "fixtures/existing-mern",
+      "expectedUaStatus": "GRAPH_AVAILABLE"
+    },
+    {
+      "id": "INT-03-honest-fallback-without-external-tools",
+      "fixture": "fixtures/new-project",
+      "expectedUaStatus": "NOT_INSTALLED"
+    }
+  ]
+}

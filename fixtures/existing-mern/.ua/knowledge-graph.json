@@ -1,0 +1,13 @@
+{
+  "generatedBy": "understand-anything-mock-fixture",
+  "nodes": [
+    { "id": "src/config/pricing.mjs", "type": "file", "layer": "config" },
+    { "id": "src/api/subscriptions.mjs", "type": "file", "layer": "api" },
+    { "id": "src/models/Subscription.mjs", "type": "file", "layer": "data" },
+    { "id": "public/pricing.html", "type": "file", "layer": "ui" }
+  ],
+  "edges": [
+    { "from": "src/api/subscriptions.mjs", "to": "src/config/pricing.mjs", "type": "imports" },
+    { "from": "src/api/subscriptions.mjs", "to": "src/models/Subscription.mjs", "type": "imports" }
+  ]
+}

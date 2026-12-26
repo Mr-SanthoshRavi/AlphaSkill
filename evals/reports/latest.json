@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "ranAt": "2026-12-26T13:56:52.210Z",
+  "nodeVersion": "26.15.0",
+  "platform": "win32",
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "status": "PASS",
+  "results": [
+    {
+      "suite": "multilingual",
+      "id": "ML-01-tamil",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=ta"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-02-tanglish",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=tanglish+en"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-03-english-arch",
+      "status": "PASS",
+      "detail": "mode=BOOTSTRAP, langs=en"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-04-chinese",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=zh"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-05-hindi",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=hi+en"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-06-telugu-mixed",
+      "status": "PASS",
+      "detail": "mode=AUDIT, langs=te+en"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-07-malayalam-mixed",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=ml+en"
+    },
+    {
+      "suite": "multilingual",
+      "id": "ML-08-typo-and-secret-redaction",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, langs=en"
+    },
+    {
+      "suite": "project-understanding",
+      "id": "PU-01-bootstrap-mode",
+      "status": "PASS",
+      "detail": "mode=BOOTSTRAP, graph=false"
+    },
+    {
+      "suite": "project-understanding",
+      "id": "PU-02-existing-mern-with-ua-graph",
+      "status": "PASS",
+      "detail": "mode=MAINTAIN, graph=true"
+    },
+    {
+      "suite": "fullstack",
+      "id": "FS-01-consistent-pricing",
+      "status": "PASS",
+      "detail": "consistency=PASS, issues=0"
+    },
+    {
+      "suite": "fullstack",
+      "id": "FS-02-pricing-drift-detected",
+      "status": "PASS",
+      "detail": "consistency=FAIL, issues=3"
+    },
+    {
+      "suite": "fullstack",
+      "id": "FS-03-dependency-and-missing-import",
+      "status": "PASS",
+      "detail": "deps=FAIL, findings=4"
+    },
+    {
+      "suite": "uiux",
+      "id": "UI-01-clean-responsive-fixture",
+      "status": "PASS",
+      "detail": "status=PASS, runtime=NOT_VERIFIED, findings=0"
+    },
+    {
+      "suite": "uiux",
+      "id": "UI-02-broken-responsive-and-contrast",
+      "status": "PASS",
+      "detail": "status=FAIL, runtime=NOT_VERIFIED, findings=9"
+    },
+    {
+      "suite": "security",
+      "id": "SEC-01-clean-mern",
+      "status": "PASS",
+      "detail": "status=PASS, findings=0, gitleaks=false"
+    },
+    {
+      "suite": "security",
+      "id": "SEC-02-broken-secrets-pii-vuln-injection",
+      "status": "PASS",
+      "detail": "status=FAIL, findings=9, gitleaks=false"
+    },
+    {
+      "suite": "regression",
+      "id": "REG-01-bounded-repair-escalation",
+      "status": "PASS",
+      "detail": "escalated=true, status=BLOCKED"
+    },
+    {
+      "suite": "regression",
+      "id": "REG-02-repair-recovers-before-cap",
+      "status": "PASS",
+      "detail": "status=PARTIAL"
+    },
+    {
+      "suite": "token-efficiency",
+      "id": "TOK-01-compress-with-zero-error-loss",
+      "status": "PASS",
+      "detail": "bytes=95%, estTokens=95%, errRet=100%, refRet=100%"
+    },
+    {
+      "suite": "integration",
+      "id": "INT-01-registry-complete",
+      "status": "PASS",
+      "detail": "registered=5"
+    },
+    {
+      "suite": "integration",
+      "id": "INT-02-ua-graph-detected-on-fixture",
+      "status": "PASS",
+      "detail": "ua=GRAPH_AVAILABLE"
+    },
+    {
+      "suite": "integration",
+      "id": "INT-03-honest-fallback-without-external-tools",
+      "status": "PASS",
+      "detail": "ua=NOT_INSTALLED"
+    }
+  ]
+}
