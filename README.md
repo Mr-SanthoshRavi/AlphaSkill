@@ -7,7 +7,7 @@
 <p align="center">
   AlphaSkill is a modular, zero-dependency open-source Agent Skill that helps AI coding agents understand existing projects, investigate requirements, plan complete implementations, improve code quality, and verify results through evidence-based engineering workflows.
 </p>
-
+ 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-14B8A6?style=flat-square" /></a>
   <a href="package.json"><img alt="Node.js >= 18" src="https://img.shields.io/badge/node-%3E%3D18-6366F1?style=flat-square" /></a>
