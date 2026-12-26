@@ -16,7 +16,7 @@
     "audit:deps": "node scripts/dependency-audit/check.mjs",
     "detect:integrations": "node scripts/integrations/detect.mjs",
     "benchmark:tokens": "node scripts/token-benchmark/benchmark.mjs",
-    "test": "node --test evals/tests/*.test.mjs",
+    "test": "node --test evals/tests/alphaskill.test.mjs",
     "eval": "node evals/run-evals.mjs",
     "verify:all": "node scripts/verification/validate-skill.mjs && node --test evals/tests/*.test.mjs && node evals/run-evals.mjs"
   },

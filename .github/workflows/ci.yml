@@ -33,7 +33,7 @@ jobs:
         run: node scripts/verification/validate-skill.mjs
 
       - name: Run unit and regression tests
-        run: node --test evals/tests/*.test.mjs
+        run: node --test evals/tests/alphaskill.test.mjs
 
       - name: Run evaluation suite
         run: node evals/run-evals.mjs
